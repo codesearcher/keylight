@@ -28,7 +28,7 @@ Explaining...: https://youtu.be/hf_up2DuCaI <br>
 Example of use: https://youtu.be/CtoOl9FGTGM<br>
 
 # Next steps
--Bugs fixes<br>
--Create functions that join repetitive tasks in one block of code<br>
+-Bugs fixes.<br>
+-Create functions that join repetitive tasks in one block of code.<br>
 
 Dedicated to all music lovers!<br>
